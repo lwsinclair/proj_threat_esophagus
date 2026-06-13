@@ -1,0 +1,8 @@
+{
+    "bundle": "t001_corr_esophagus_threat_control",
+    "source_file": "workpackage_2/WP2_Code_final.sas",
+    "source_blob_sha": "3fadb32050c010de1c2a18835e98724a400840d6",
+    "source_commit": "aea8820dd859c41e380a465d94a6612a1050a4f5",
+    "tier": "real_data",
+    "notes": "PROC CORR (Pearson + Spearman) on the esophagus RT/fear/intensity summary scores under control vs threat, taken verbatim from the mediation-analysis section. The dataset was changed from the user LIBNAME-qualified wp2.wp2_datawide to an inline wp2_datawide built from a sample of workpackage_2/wp2_datawide.csv projected to the six summary columns the CORR steps analyze (46 participants)."
+}

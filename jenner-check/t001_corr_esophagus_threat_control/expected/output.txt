@@ -1,0 +1,57 @@
+                    The CORR Procedure
+          2 Variables:    Intensity_Esophagus_Control   Intensity_Esophagus_Threat
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Intensity_Esophagus_Control        46  15.77627   7.82519   725.70833   4.37500  40.87500
+Intensity_Esophagus_Threat         46  21.78804  10.44072  1002.25000   5.54167  50.87500
+RT_Esophagus_Control               46   0.43627   0.19375    20.06846   0.22272   1.05816
+RT_Esophagus_Threat                46   0.45084   0.17454    20.73874   0.22257   0.82410
+Fear_Esophagus_Control             46  10.14130  11.22618   466.50000   0.00000  40.87500
+Fear_Esophagus_Threat              46  33.51993  25.85157  1541.91667   0.00000  91.91667
+   Pearson Correlation Coefficients, N = 46
+          Prob > |r| under H0: Rho=0
+          Intensity_Esophagus_ControlIntensity_Esophagus_Threat
+--------  --------  --------
+RT_Esophagus_Control  -0.07283  -0.00447
+            0.6305    0.9765
+RT_Esophagus_Threat  -0.01268   0.02633
+            0.9333    0.8621
+Fear_Esophagus_Control         .         .
+                 .         .
+Fear_Esophagus_Threat         .         .
+                 .         .
+   Spearman Correlation Coefficients, N = 46
+          Intensity_Esophagus_ControlIntensity_Esophagus_Threat
+--------  --------  --------
+RT_Esophagus_Control  -0.18236  -0.03583
+RT_Esophagus_Threat  -0.06802  -0.02399
+Fear_Esophagus_Control         .         .
+Fear_Esophagus_Threat         .         .
+                    The CORR Procedure
+          3 Variables:    Intensity_Esophagus_Control   RT_Esophagus_Control   Fear_Esophagus_Control
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Intensity_Esophagus_Control        46  15.77627   7.82519   725.70833   4.37500  40.87500
+RT_Esophagus_Control               46   0.43627   0.19375    20.06846   0.22272   1.05816
+Fear_Esophagus_Control             46  10.14130  11.22618   466.50000   0.00000  40.87500
+Intensity_Esophagus_Threat         46  21.78804  10.44072  1002.25000   5.54167  50.87500
+RT_Esophagus_Threat                46   0.45084   0.17454    20.73874   0.22257   0.82410
+Fear_Esophagus_Threat              46  33.51993  25.85157  1541.91667   0.00000  91.91667
+   Pearson Correlation Coefficients, N = 46
+          Prob > |r| under H0: Rho=0
+          Intensity_Esophagus_ControlRT_Esophagus_ControlFear_Esophagus_Control
+--------  --------  --------  --------
+Intensity_Esophagus_Threat   0.82993  -0.00447   0.34659
+              .       0.9765    0.0183
+RT_Esophagus_Threat  -0.01268   0.83465  -0.03804
+            0.9333      .       0.8018
+Fear_Esophagus_Threat   0.30945  -0.08137   0.70649
+            0.0364    0.5909      .
+   Spearman Correlation Coefficients, N = 46
+          Intensity_Esophagus_ControlRT_Esophagus_ControlFear_Esophagus_Control
+--------  --------  --------  --------
+Intensity_Esophagus_Threat   0.82559  -0.03583   0.32540
+RT_Esophagus_Threat  -0.06802   0.81092   0.06192
+Fear_Esophagus_Threat   0.18990  -0.01715   0.73188

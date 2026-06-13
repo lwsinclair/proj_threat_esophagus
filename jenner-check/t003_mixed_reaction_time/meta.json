@@ -1,0 +1,8 @@
+{
+    "bundle": "t003_mixed_reaction_time",
+    "source_file": "workpackage_2/WP2_Code_final.sas",
+    "source_blob_sha": "3fadb32050c010de1c2a18835e98724a400840d6",
+    "source_commit": "aea8820dd859c41e380a465d94a6612a1050a4f5",
+    "tier": "real_data",
+    "notes": "The reaction-time PROC MIXED model, derived from the author's model: dependent variable BC_RT, a participant random effect, the conditionCoded fixed effect, and the Kenward-Roger (ddfm=kr2) denominator-df method. The fixed-effects specification is reduced to the terms estimable on the bundled long-format sample (the full program also models the body-location factor and an arh(1)/un@ar(1) covariance structure over the complete dataset). Input dataset changed from wp2.wp2_dataLong to an inline wp2_dataLong built from a sample of workpackage_2/wp2_datalong.csv (12 participants across both groups, 96 rows)."
+}

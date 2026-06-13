@@ -1,0 +1,47 @@
+        The Mixed Procedure        
+         Model Information         
+
+Item                          Value
+-------------------------  --------
+Dependent Variable            BC_RT
+Estimation Method              REML
+Degrees of Freedom Method       KR2
+Number of Observations           96
+
+ Covariance Parameter Estimates 
+
+Cov Parm   Subject      Estimate
+---------  -----------  --------
+Intercept  participant    0.8501
+Residual                  0.1619
+
+           Type III Tests of Fixed Effects            
+
+Effect            Num DF    Den DF   F Value    Pr > F
+--------------  --------  --------  --------  --------
+conditionCoded         1      83.0      0.69    0.4074
+group                  1      10.0      3.40    0.0948
+
+         Fit Statistics          
+
+Statistic                   Value
+-----------------------  --------
+-2 Res Log Likelihood    145.8896
+AIC (Smaller is Better)  155.8896
+BIC (Smaller is Better)  168.7113
+
+                       Solution for Fixed Effects                        
+
+Effect             Estimate  Standard Error        DF   t Value  Pr > |t|
+-----------------  --------  --------------  --------  --------  --------
+Intercept           -0.2041          0.2731      10.0     -0.75    0.4722
+conditionCoded_-1   -0.0342          0.0411      83.0     -0.83    0.4074
+group_A             -0.5040          0.2731      10.0     -1.85    0.0948
+
+                         Least Squares Means                          
+                        Effect=conditionCoded                         
+
+conditionCoded  Estimate  Standard Error        DF   t Value  Pr > |t|
+--------------  --------  --------------  --------  --------  --------
+-1               -0.2383          0.2762      10.5     -0.86    0.4077
+1                -0.1699          0.2762      10.5     -0.62    0.5517

@@ -1,0 +1,8 @@
+{
+    "bundle": "t002_data_step_feardiff",
+    "source_file": "workpackage_2/WP2_Code_final.sas",
+    "source_blob_sha": "3fadb32050c010de1c2a18835e98724a400840d6",
+    "source_commit": "aea8820dd859c41e380a465d94a6612a1050a4f5",
+    "tier": "real_data",
+    "notes": "The delta-variable DATA step from the mediation section that derives FearDiff_Esophagus = Fear_Esophagus_Threat - Fear_Esophagus_Control, taken verbatim, followed by a PROC MEANS that summarizes the original fear scores and the created difference variable. Input dataset changed from wp2.wp2_datawide to an inline wp2_datawide built from a sample of workpackage_2/wp2_datawide.csv (46 participants)."
+}

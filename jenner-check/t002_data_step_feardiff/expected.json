@@ -1,0 +1,20 @@
+{
+    "_captured_at": "2026-06-13T16:09:00Z",
+    "_captured_run_id": "r_019ec1c42b567eb19278e9cfc184ef3f",
+    "_captured_from": "https://api.jenneranalytics.com/v1/run",
+    "status": "ok",
+    "exit_code": 0,
+    "log_contains": [
+        "NOTE: Option OBS changed to 100.",
+        "NOTE: Wrote wp2_datawide (46 rows, 8 columns).",
+        "NOTE: PROC MEANS"
+    ],
+    "log_does_not_contain": [
+        "ERROR:",
+        "[JENNER-ERROR"
+    ],
+    "diagnostics": {
+        "parse_warnings": [],
+        "runtime_warnings": []
+    }
+}
